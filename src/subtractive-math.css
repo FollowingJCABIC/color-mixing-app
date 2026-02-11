@@ -1,0 +1,305 @@
+.subtractive-math {
+  --math-ink: #d3ecf7;
+}
+
+.formula-sheet,
+.worked-example,
+.exercises-panel {
+  gap: 14px;
+}
+
+.math-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.math-card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 12px;
+  background: rgba(10, 12, 14, 0.58);
+  display: grid;
+  gap: 8px;
+}
+
+.math-card h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.math-card code {
+  display: block;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--math-ink);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.latex-inline {
+  display: inline-flex;
+  margin: 0 6px;
+  vertical-align: middle;
+  max-width: 100%;
+}
+
+.latex-block {
+  display: block;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--math-ink);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.latex-fallback {
+  display: block;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--math-ink);
+  font-size: 0.78rem;
+  line-height: 1.45;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.latex-fallback-inline {
+  display: inline-flex;
+  margin: 0 6px;
+  padding: 2px 6px;
+  border-radius: 8px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--math-ink);
+  font-size: 0.78rem;
+}
+
+.latex-block .katex-display {
+  margin: 0;
+}
+
+.latex-inline .katex {
+  font-size: 0.95em;
+}
+
+.math-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.symbol-guide {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 12px;
+  background: rgba(10, 12, 14, 0.48);
+  display: grid;
+  gap: 10px;
+}
+
+.symbol-guide h3 {
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+.symbol-intro {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.symbol-grid {
+  display: grid;
+  gap: 8px;
+}
+
+.symbol-row {
+  display: grid;
+  grid-template-columns: minmax(120px, 220px) 1fr;
+  align-items: start;
+  gap: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 8px;
+}
+
+.symbol-row:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.symbol-row span {
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.4;
+}
+
+.symbol-row span strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.example-steps {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--muted);
+  display: grid;
+  gap: 8px;
+}
+
+.example-result {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 10px;
+  background: rgba(10, 12, 14, 0.55);
+}
+
+.example-swatch {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.exercise-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 12px;
+}
+
+.exercise-card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 12px;
+  background: rgba(10, 12, 14, 0.58);
+  display: grid;
+  gap: 10px;
+}
+
+.exercise-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.exercise-header h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.exercise-header p {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.exercise-prompt {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.exercise-given {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 0.84rem;
+  display: grid;
+  gap: 5px;
+}
+
+.answer-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.answer-row label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.answer-row input {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ink);
+  padding: 8px 10px;
+}
+
+.exercise-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.exercise-feedback {
+  border-radius: 12px;
+  border: 1px solid;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.84rem;
+}
+
+.exercise-feedback.pass {
+  border-color: rgba(79, 227, 193, 0.52);
+  background: rgba(79, 227, 193, 0.12);
+}
+
+.exercise-feedback.fail {
+  border-color: rgba(255, 161, 122, 0.52);
+  background: rgba(255, 161, 122, 0.12);
+}
+
+.feedback-swatch {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.solution-block {
+  border-radius: 12px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 10px;
+  display: grid;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.83rem;
+}
+
+@media (max-width: 720px) {
+  .symbol-row {
+    grid-template-columns: 1fr;
+  }
+
+  .answer-row {
+    grid-template-columns: 1fr;
+  }
+
+  .exercise-feedback {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

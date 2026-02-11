@@ -1,0 +1,156 @@
+.paint-quiz .quiz-panel {
+  gap: 16px;
+}
+
+.target-card {
+  display: grid;
+  grid-template-columns: 84px 1fr;
+  gap: 14px;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  background: rgba(10, 12, 14, 0.58);
+  padding: 12px;
+}
+
+.target-swatch {
+  width: 84px;
+  height: 84px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.28);
+}
+
+.target-label {
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-size: 0.72rem;
+  margin-bottom: 4px;
+}
+
+.pigment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+}
+
+.pigment-chip {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--ink);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.pigment-chip:hover {
+  border-color: color-mix(in oklab, var(--accent-sub), transparent 20%);
+}
+
+.pigment-chip.active {
+  background: color-mix(in oklab, var(--accent-sub), #101418 40%);
+  border-color: color-mix(in oklab, var(--accent-sub), transparent 15%);
+  color: #0b0e10;
+  font-weight: 600;
+}
+
+.pigment-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.25);
+}
+
+.selected-readout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+}
+
+.selected-readout span {
+  color: var(--muted);
+}
+
+.selected-readout code {
+  font-family: 'Space Grotesk', monospace;
+  font-size: 0.88rem;
+}
+
+.quiz-error {
+  margin: 0;
+  color: #ffc6ae;
+  font-size: 0.85rem;
+}
+
+.quiz-feedback {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 12px;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.quiz-feedback.pass {
+  border-color: rgba(79, 227, 193, 0.52);
+  background: rgba(79, 227, 193, 0.12);
+}
+
+.quiz-feedback.fail {
+  border-color: rgba(255, 161, 122, 0.52);
+  background: rgba(255, 161, 122, 0.12);
+}
+
+.quiz-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.quiz-actions .primary {
+  flex: 0 1 260px;
+}
+
+.quiz-summary {
+  margin: 0;
+  color: var(--muted);
+}
+
+.quiz-results {
+  display: grid;
+  gap: 10px;
+}
+
+.quiz-result-row {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(10, 12, 14, 0.58);
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+@media (max-width: 680px) {
+  .target-card {
+    grid-template-columns: 1fr;
+  }
+
+  .target-swatch {
+    width: 100%;
+    max-width: 120px;
+    justify-self: start;
+  }
+
+  .quiz-result-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

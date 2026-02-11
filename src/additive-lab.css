@@ -1,0 +1,155 @@
+.additive-lab {
+  --accent-add: #63d5ff;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 20px;
+}
+
+.photon-stage {
+  width: 100%;
+  height: 280px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(7, 10, 14, 0.8);
+}
+
+.plot-card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  background: rgba(14, 18, 23, 0.88);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.plot-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+}
+
+.plot-card p {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.chromaticity-svg {
+  width: 100%;
+  height: 220px;
+  border-radius: 14px;
+  background: rgba(9, 12, 16, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.chromaticity-svg text {
+  fill: rgba(248, 245, 233, 0.85);
+  font-size: 4px;
+  letter-spacing: 0.3px;
+}
+
+.tri-outline {
+  fill: rgba(255, 255, 255, 0.02);
+  stroke: rgba(255, 255, 255, 0.25);
+  stroke-width: 0.8;
+}
+
+.mix-point {
+  fill: #ffffff;
+  stroke: rgba(0, 0, 0, 0.7);
+  stroke-width: 1;
+}
+
+.energy-list {
+  display: grid;
+  gap: 10px;
+}
+
+.energy-row {
+  display: grid;
+  grid-template-columns: 18px 1fr auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.energy-row span {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.energy-row code {
+  font-size: 0.78rem;
+}
+
+.energy-track {
+  position: relative;
+  height: 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  overflow: hidden;
+}
+
+.energy-raw {
+  position: absolute;
+  inset: 0 auto 0 0;
+  opacity: 0.55;
+}
+
+.energy-mapped {
+  position: absolute;
+  inset: 2px auto 2px 2px;
+  border: 2px solid;
+  border-radius: 999px;
+  background: transparent;
+}
+
+.formula-theater {
+  gap: 14px;
+}
+
+.formula-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.formula-card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(9, 12, 16, 0.8);
+  border-radius: 14px;
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+}
+
+.formula-card h3 {
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+.formula-card code {
+  display: inline-flex;
+  font-family: 'Space Grotesk', monospace;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.03);
+  color: #d7f2ff;
+  font-size: 0.82rem;
+}
+
+.formula-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 980px) {
+  .viz-grid {
+    grid-template-columns: 1fr;
+  }
+}
